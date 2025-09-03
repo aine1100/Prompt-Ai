@@ -3,8 +3,13 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  
   body {
     @apply bg-black text-white antialiased;
+    font-family: var(--font-inter);
     font-feature-settings: "rlig" 1, "calt" 1;
   }
 }

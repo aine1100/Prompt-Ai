@@ -23,7 +23,7 @@ export default function CopyButton({ text }: CopyButtonProps) {
   return (
     <button
       onClick={handleCopy}
-      className="btn-secondary flex items-center gap-2"
+      className="midday-btn-secondary flex items-center gap-2"
     >
       {copied ? (
         <>

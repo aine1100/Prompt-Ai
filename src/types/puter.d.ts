@@ -1,4 +1,10 @@
+interface AIMessage {
+  content: string;
+  role: 'user' | 'assistant' | 'system';
+}
+
 interface AIResponse {
+  message: AIMessage;
   output_text?: string;
 }
 
@@ -16,5 +22,11 @@ interface Puter {
 }
 
 declare global {
-  const puter: Puter;
+  interface Window {
+    puter?: Puter;
+  }
+  
+  const puter: Puter | undefined;
 }
+
+export {};
