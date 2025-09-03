@@ -10,7 +10,7 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4.17-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
 [![React](https://img.shields.io/badge/React-19.1.0-61DAFB?style=for-the-badge&logo=react)](https://reactjs.org/)
 
-[Live Demo]((https://prompt-ai-9v7k.vercel.app/)) • [Documentation](#-documentation) • [Contributing](#-contributing)
+[Live Demo](https://prompt-ai-9v7k.vercel.app/) • [Documentation](#-documentation) • [Contributing](#-contributing)
 
 </div>
 
